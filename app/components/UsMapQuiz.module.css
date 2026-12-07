@@ -1,0 +1,77 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.title {
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+.inputRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.input {
+  font-size: 1rem;
+  padding: 8px 12px;
+  border: 1px solid #b0b8c1;
+  border-radius: 6px;
+  min-width: 220px;
+}
+
+.input:focus {
+  outline: 2px solid #2e7d32;
+  outline-offset: 1px;
+}
+
+.progress {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.resetButton {
+  font-size: 0.9rem;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #b0b8c1;
+  background: #f3f5f7;
+  cursor: pointer;
+}
+
+.resetButton:hover {
+  background: #e7ebee;
+}
+
+.mapWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.congrats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 20px;
+  border-radius: 10px;
+  background: #e8f5e9;
+  color: #1b5e20;
+}
